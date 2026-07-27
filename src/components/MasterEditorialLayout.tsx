@@ -156,7 +156,11 @@ export function MasterEditorialLayout({
 
           {keywords || description ? (
             <div className="master-matrix__copy">
-              {keywords ? <p className="master-matrix__keywords">{keywords}</p> : null}
+              {keywords ? (
+                <p className="master-matrix__keywords">
+                  <span className="design-project-keywords__label">Keywords:</span> {keywords}
+                </p>
+              ) : null}
               {description ? (
                 <>
                   <p className="master-matrix__intro-label">Introduction</p>

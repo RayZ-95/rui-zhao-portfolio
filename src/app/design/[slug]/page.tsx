@@ -59,7 +59,7 @@ export default async function DesignProjectPage({ params }: PageProps) {
   const isDesignSkill = designSkillsGroup.sections.some((item) => item.id === section);
   const stripTitle =
     isDesignSkill && project.hideEditorialCopy ? "" : project.title;
-  const keywords = showEditorialCopy && keywordList ? `Keywords: ${keywordList}` : "";
+  const keywords = showEditorialCopy && keywordList ? keywordList : "";
   const description = showEditorialCopy ? project.description : "";
 
   return (
