@@ -86,8 +86,8 @@ export function MasterStripLayout({
             {keywordList || description ? (
               <div className="master-strip__intro-body">
                 {keywordList ? (
-                  <p className="master-strip__text">
-                    <span className="master-strip__label">Keywords:</span> {keywordList}
+                  <p className="master-strip__text master-strip__text--keywords">
+                    <span className="master-strip__label master-strip__label--keywords">Keywords:</span> {keywordList}
                   </p>
                 ) : null}
                 {description ? (

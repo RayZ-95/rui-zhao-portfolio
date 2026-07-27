@@ -1550,12 +1550,21 @@ html:has(.design-page) body {
   margin: clamp(1.25rem, 2.4vh, 1.75rem) 0 0.55rem;
 }
 
+.master-strip__label--keywords {
+  letter-spacing: 0;
+  text-transform: none;
+}
+
 .master-strip__text {
   margin: 0;
   font-size: var(--master-strip-text);
   font-weight: 400;
   line-height: 1.5;
   color: #333;
+}
+
+.master-strip__text--keywords {
+  text-transform: none;
 }
 
 .master-strip__text--body {
