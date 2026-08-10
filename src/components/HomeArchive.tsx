@@ -457,6 +457,26 @@ function getMobileGroupY(width: number, scale: number) {
   return (width < 768 ? 0.28 : ARCHIVE_GROUP_Y_OFFSET) * scale;
 }
 
+function getRingLayout(width: number) {
+  if (width < 768) {
+    return {
+      radiusX: 1.42,
+      radiusY: 0.32,
+      radiusZ: 1.55,
+      autoSpeed: 0.00011,
+      scrollTurns: Math.PI * 2.2
+    };
+  }
+
+  return {
+    radiusX: 2.75,
+    radiusY: 0.62,
+    radiusZ: 2.45,
+    autoSpeed: 0.00009,
+    scrollTurns: Math.PI * 2.4
+  };
+}
+
 export function HomeArchive({ items }: { items: HomeArchiveItem[] }) {
   const layers = useMemo(() => buildArchiveLayers(items), [items]);
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
@@ -507,6 +527,8 @@ export function HomeArchive({ items }: { items: HomeArchiveItem[] }) {
     }));
     const raycaster = new THREE.Raycaster();
     const pickMouse = new THREE.Vector2();
+    let ringRotation = 0;
+    let lastFrameTime = performance.now();
 
     const meshes = layers.map((layer, index) => {
       const placeholder = createPlaceholderTexture(layer);
@@ -687,18 +709,24 @@ export function HomeArchive({ items }: { items: HomeArchiveItem[] }) {
         const width = container.clientWidth;
         const selected = selectedIndexRef.current;
         const hasSelection = selected >= 0;
+        const now = performance.now();
+        const deltaMs = Math.min(now - lastFrameTime, 64);
+        lastFrameTime = now;
 
         browseRef.current += (targetBrowseRef.current - browseRef.current) * 0.07;
         const browse = browseRef.current;
         const baseZ = getCameraBaseZ(scale, width);
-        const travel = visual ? Math.max(layers.length * 0.11, 5.8) : 3.8;
+        const ring = getRingLayout(width);
+        const travel = visual ? Math.max(layers.length * 0.08, 4.2) : 3.8;
         const focusIndex = browse * Math.max(layers.length - 1, 1);
         const browseLayer = layers[Math.round(focusIndex)] ?? layers[0];
         const focusPullZ = 2.1;
-        const cameraTargetX = hasSelection ? 0 : -browseLayer.x * 0.18;
-        const cameraTargetY = hasSelection ? 0 : -browseLayer.y * 0.18;
+        ringRotation += deltaMs * ring.autoSpeed;
+
+        const cameraTargetX = hasSelection ? 0 : -browseLayer.x * 0.08;
+        const cameraTargetY = hasSelection ? 0 : -browseLayer.y * 0.08;
         const cameraTargetZ = hasSelection ? baseZ - 1.2 : baseZ - travel * browse;
-        const targetGroupX = hasSelection ? 0 : width < 768 ? 0.35 * scale : 1.1 * scale;
+        const targetGroupX = hasSelection ? 0 : width < 768 ? 0.42 * scale : 1.22 * scale;
         const targetGroupY = hasSelection ? 0 : getMobileGroupY(width, scale);
 
         camera.position.x += (cameraTargetX - camera.position.x) * 0.08;
@@ -714,7 +742,16 @@ export function HomeArchive({ items }: { items: HomeArchiveItem[] }) {
         ms.forEach((card, index) => {
           const layer = layers[index];
           const isSelected = selected === index;
-          const sequenceOffset = hasSelection || isSelected ? 0 : (focusIndex - index) * 0.1;
+          const ringAngle =
+            (index / Math.max(layers.length, 1)) * Math.PI * 2 +
+            ringRotation +
+            browse * ring.scrollTurns;
+          const ringDepth = Math.sin(ringAngle);
+          const ringX = Math.cos(ringAngle) * ring.radiusX;
+          const ringY = Math.sin(ringAngle) * ring.radiusY;
+          const ringZ = ringDepth * ring.radiusZ;
+          const ringScale = THREE.MathUtils.mapLinear(ringDepth, -1, 1, 0.68, 1.16);
+          const ringOpacity = THREE.MathUtils.mapLinear(ringDepth, -1, 1, 0.38, 1);
           const targetPullZ = isSelected ? focusPullZ : hasSelection ? -2.2 : 0;
           const fitScale = isSelected
             ? getFocusFitScale(
@@ -726,11 +763,11 @@ export function HomeArchive({ items }: { items: HomeArchiveItem[] }) {
                 focusPullZ
               )
             : 1;
-          const targetScale = isSelected ? fitScale : hasSelection ? 0.5 : 1;
+          const targetScale = isSelected ? fitScale : hasSelection ? 0.5 : ringScale;
           const targetRotMix = isSelected ? 1 : 0;
           const targetCenterX = isSelected ? -layer.x : 0;
           const targetCenterY = isSelected ? -layer.y : 0;
-          const targetOpacity = isSelected ? 1 : hasSelection ? 0.05 : 1;
+          const targetOpacity = isSelected ? 1 : hasSelection ? 0.05 : ringOpacity;
 
           pl[index].z += (targetPullZ - pl[index].z) * 0.1;
           pl[index].scale += (targetScale - pl[index].scale) * 0.1;
@@ -739,9 +776,9 @@ export function HomeArchive({ items }: { items: HomeArchiveItem[] }) {
           pl[index].centerY += (targetCenterY - pl[index].centerY) * 0.1;
           pl[index].opacity += (targetOpacity - pl[index].opacity) * 0.12;
 
-          const targetX = layer.x + pl[index].centerX;
-          const targetY = layer.y + pl[index].centerY;
-          const targetZ = isSelected ? pl[index].z : layer.z + sequenceOffset + pl[index].z;
+          const targetX = (hasSelection ? layer.x : ringX) + pl[index].centerX;
+          const targetY = (hasSelection ? layer.y : ringY) + pl[index].centerY;
+          const targetZ = isSelected ? pl[index].z : hasSelection ? layer.z + pl[index].z : ringZ + pl[index].z;
 
           card.position.x += (targetX - card.position.x) * 0.07;
           card.position.y += (targetY - card.position.y) * 0.07;
@@ -751,9 +788,14 @@ export function HomeArchive({ items }: { items: HomeArchiveItem[] }) {
           card.visible = !hasSelection || isSelected;
 
           const rotMix = pl[index].rotMix;
-          card.rotation.x += (layer.rotX * (1 - rotMix) - card.rotation.x) * 0.09;
-          card.rotation.y += (layer.rotY * (1 - rotMix) - card.rotation.y) * 0.09;
-          card.rotation.z += (layer.rotZ * (1 - rotMix) - card.rotation.z) * 0.09;
+          const ringRotY = Math.sin(ringAngle) * 0.34;
+          const ringRotZ = Math.cos(ringAngle) * 0.055;
+          const targetRotX = hasSelection ? layer.rotX * (1 - rotMix) : 0.03 * Math.cos(ringAngle);
+          const targetRotY = hasSelection ? layer.rotY * (1 - rotMix) : ringRotY;
+          const targetRotZ = hasSelection ? layer.rotZ * (1 - rotMix) : ringRotZ;
+          card.rotation.x += (targetRotX - card.rotation.x) * 0.09;
+          card.rotation.y += (targetRotY - card.rotation.y) * 0.09;
+          card.rotation.z += (targetRotZ - card.rotation.z) * 0.09;
 
           if (visual) {
             setArchiveCardOpacity(card, pl[index].opacity);
