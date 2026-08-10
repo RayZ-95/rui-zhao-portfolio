@@ -18,7 +18,7 @@
         "/images/designs/shell jacket 2.jpg",
         "/images/designs/shell jacket 3.jpg"
       ],
-      "sortOrder": 1,
+      "sortOrder": 5,
       "featured": true,
       "published": true,
       "section": "PhD"
@@ -41,7 +41,29 @@
         "/images/designs/BLOOMING 2.jpg",
         "/images/designs/BLOOMING 3.jpg"
       ],
-      "sortOrder": 3,
+      "sortOrder": 2,
+      "featured": true,
+      "published": true,
+      "section": "PhD"
+    },
+    {
+      "title": "Reconstructing Song Dynasty Peony Motifs in the Age of AI: A Knit Jacquard Design Transformation",
+      "slug": "reconstructing-song-dynasty-peony-motifs-ai-knit-jacquard",
+      "stage": "PhD",
+      "year": "2026",
+      "category": "AI-assisted design",
+      "tags": [
+        "knitting jacquard",
+        "textile heritage"
+      ],
+      "description": "This design reinterprets peony motifs excavated from the Southern Song dynasty Zhou family tomb in Jiangxi, China, through AI-assisted design and fully fashioned knitted jacquard techniques. According to cultural translation theory, traditional floral motifs were reconstructed using ChatGPT and Google Nano Banana and transformed into contemporary repeating patterns integrated with geometric check structures. The design combines layered jacquard knitting, semi-transparent organza, and silk-blended yarns to create depth, movement, and material contrast. Produced on a 14-gauge Shima Seiki computerized flat-knitting machine, the garment employs fully fashioned knitting to reduce cutting waste and support sustainable production. By integrating archaeological textile imagery, AI-assisted design, and digital knitting technology, this project explores how traditional cultural motifs can be translated into contemporary fashion while preserving their historical and cultural significance.",
+      "coverImage": "/images/designs/SONG DYNASTY PEONY/detial.jpg",
+      "galleryImages": [
+        "/images/designs/SONG DYNASTY PEONY/detial.jpg",
+        "/images/designs/SONG DYNASTY PEONY/Reconstructing Song Dynasty Peony_GRS_Front1.jpg",
+        "/images/designs/SONG DYNASTY PEONY/Reconstructing Song Dynasty Peony_GRS_Back1jpg.jpg"
+      ],
+      "sortOrder": 1,
       "featured": true,
       "published": true,
       "section": "PhD"
@@ -64,7 +86,7 @@
         "/images/designs/chiton 2.jpg",
         "/images/designs/chiton 3.jpg"
       ],
-      "sortOrder": 2,
+      "sortOrder": 4,
       "featured": true,
       "published": true,
       "section": "PhD"
@@ -86,7 +108,7 @@
         "/images/designs/kent 3.jpg",
         "/images/designs/kent 2.jpg"
       ],
-      "sortOrder": 4,
+      "sortOrder": 3,
       "featured": true,
       "published": true,
       "section": "PhD"
@@ -796,11 +818,11 @@
       "year": "2026",
       "title": "Reconstructing Song Dynasty Peony Motifs in the Age of AI: A Knit Jacquard Design Transformation.",
       "type": "Design Exhibitions",
-      "venue": "Submitted to the International Textile and Apparel Association Annual Conference Proceedings.",
-      "status": "Under review",
+      "venue": "International Textile and Apparel Association Annual Conference.",
+      "status": "Accepted",
       "doiUrl": "",
       "externalUrl": "",
-      "citationText": "Zhao, R., & Liu, C. (2026, under review). Reconstructing Song Dynasty Peony Motifs in the Age of AI: A Knit Jacquard Design Transformation. Submitted to the International Textile and Apparel Association Annual Conference Proceedings.",
+      "citationText": "Zhao, R., & Liu, C. (2026, accepted). Reconstructing Song Dynasty Peony Motifs in the Age of AI: A Knit Jacquard Design Transformation. International Textile and Apparel Association Annual Conference.",
       "sortOrder": 21,
       "published": true,
       "coverImage": "/images/designs/IMG_7327.JPG"
@@ -810,11 +832,11 @@
       "year": "2026",
       "title": "Blooming Bayou: A Louisiana Wetland-Inspired Fashion Design Based on Native Floral Imagery.",
       "type": "Design Exhibitions",
-      "venue": "Submitted to 2026 Fashion Symposium.",
-      "status": "Accepted",
+      "venue": "2026 Fashion Symposium.",
+      "status": "Published",
       "doiUrl": "",
-      "externalUrl": "",
-      "citationText": "Zhao, R., & Liu, C. (2026, accepted). Blooming Bayou: A Louisiana Wetland-Inspired Fashion Design Based on Native Floral Imagery. Submitted to 2026 Fashion Symposium.",
+      "externalUrl": "https://repository.lsu.edu/cgi/viewcontent.cgi?article=1044&context=lsufashion2026",
+      "citationText": "Zhao, R., & Liu, C. (2026). Blooming Bayou: A Louisiana Wetland-Inspired Fashion Design Based on Native Floral Imagery. 2026 Fashion Symposium.",
       "sortOrder": 22,
       "published": true,
       "coverImage": "/images/designs/环保比赛.jpg"
