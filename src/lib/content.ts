@@ -58,14 +58,17 @@ export const grantGroups = [
     label: "1. Extramural Support",
     sublabel: "Under Review",
     grants: [
-      "Liu, C. (Principal Investigator), Mamp, M. (Co-Investigator), & Zhao, R. (Key Personnel). (2026). Inside Geoffrey Beene: A Planning Framework for the Digitization and Interpretation of American Fashion Heritage. National Endowment for the Humanities (NEH) Collections Stewardship Program. $99,764."
+      "Liu, C. (Principal Investigator), Mamp, M. (Co-Investigator), & Zhao, R. (Key Personnel). (2026). Inside Geoffrey Beene: A Planning Framework for the Digitization and Interpretation of American Fashion Heritage. National Endowment for the Humanities (NEH) Collections Stewardship Program. $99,764. Proposal under review."
     ]
   },
   {
     label: "2. Internal Support",
     grants: [
-      "Conference Travel Grant, Louisiana State University, Fall 2025",
-      "Conference Travel Grant, Louisiana State University, Fall 2024"
+      "Dr. Harvye F. Lewis Endowed Graduate Student Travel Fund, Dept. of Textiles, Apparel Design and Merchandising, Louisiana State University, Fall 2026. Up to $500 to support travel to conferences.",
+      "Dr. Harvye F. Lewis Endowed Graduate Student Travel Fund, Dept. of Textiles, Apparel Design and Merchandising, Louisiana State University, Fall 2025. Up to $600 to support travel to conferences.",
+      "Conference Travel Grant, Graduate School, Louisiana State University, Fall 2025. Awarded $200 to support conference travel.",
+      "Dr. Harvye F. Lewis Endowed Graduate Student Travel Fund, Dept. of Textiles, Apparel Design and Merchandising, Louisiana State University, Fall 2024. Up to $400 to support travel to conferences.",
+      "Conference Travel Grant, Graduate School, Louisiana State University, Fall 2024. Awarded $200 to support conference travel."
     ]
   }
 ] as const;

@@ -27,7 +27,16 @@ function formatDoi(url: string) {
 }
 
 function isUnderReview(status: string) {
-  return status.toLowerCase().includes("under review");
+  const normalized = status.toLowerCase();
+  return (
+    normalized.includes("under review") ||
+    normalized.includes("under revision") ||
+    normalized.includes("submitted")
+  );
+}
+
+function isInPreparation(status: string) {
+  return status.toLowerCase().includes("in preparation");
 }
 
 function isAccepted(status: string) {
@@ -126,7 +135,10 @@ function EntryGroup({ label, items }: { label: string; items: Publication[] }) {
 export function ResearchEntryList({ items }: { items: Publication[] }) {
   const underReview = items.filter((item) => isUnderReview(item.status));
   const accepted = items.filter((item) => isAccepted(item.status) && !isUnderReview(item.status));
-  const published = items.filter((item) => !isUnderReview(item.status) && !isAccepted(item.status));
+  const inPreparation = items.filter((item) => isInPreparation(item.status));
+  const published = items.filter(
+    (item) => !isUnderReview(item.status) && !isAccepted(item.status) && !isInPreparation(item.status)
+  );
 
   if (items.length === 0) {
     return (
@@ -139,6 +151,7 @@ export function ResearchEntryList({ items }: { items: Publication[] }) {
       <EntryGroup items={published} label="Published" />
       <EntryGroup items={accepted} label="Accepted" />
       <EntryGroup items={underReview} label="Under Review" />
+      <EntryGroup items={inPreparation} label="In Preparation" />
     </>
   );
 }
