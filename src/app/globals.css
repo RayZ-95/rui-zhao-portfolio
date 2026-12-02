@@ -1623,12 +1623,15 @@ html:has(.design-page) body {
 
   .design-project-gallery__item[data-slot="1"] {
     grid-row: auto;
-    aspect-ratio: 3 / 4;
   }
 
-  .design-project-gallery__item[data-slot="2"],
-  .design-project-gallery__item[data-slot="3"] {
-    aspect-ratio: 4 / 3;
+  .design-project-gallery__item--empty {
+    display: none;
+  }
+
+  .design-project-gallery__image {
+    height: auto;
+    object-fit: contain;
   }
 }
 

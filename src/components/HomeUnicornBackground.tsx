@@ -4,6 +4,7 @@ import { UnicornScene } from "unicornstudio-react/next";
 import { useEffect, useState } from "react";
 
 const HOME_UNICORN_SCENE = "/videos/frosted-glass-yellow-full-glass-scene.json";
+const UNICORN_SDK_URL = "/vendor/unicornStudio-2.1.9.umd.js";
 
 export function HomeUnicornBackground() {
   const [useMobileFallback, setUseMobileFallback] = useState(true);
@@ -29,6 +30,7 @@ export function HomeUnicornBackground() {
           height="100%"
           jsonFilePath={HOME_UNICORN_SCENE}
           scale={1}
+          sdkUrl={UNICORN_SDK_URL}
           width="100%"
         />
       )}

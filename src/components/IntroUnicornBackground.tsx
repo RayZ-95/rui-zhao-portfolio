@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 
 const INTRO_UNICORN_SCENE = "/videos/shadows-remix-scene.json";
 const INTRO_BACKGROUND_FALLBACK = "/videos/shadows-remix-scene.gif";
+const UNICORN_SDK_URL = "/vendor/unicornStudio-2.1.9.umd.js";
 
 export function IntroUnicornBackground() {
   const [useMobileFallback, setUseMobileFallback] = useState(true);
@@ -31,6 +32,7 @@ export function IntroUnicornBackground() {
           jsonFilePath={INTRO_UNICORN_SCENE}
           placeholder={INTRO_BACKGROUND_FALLBACK}
           scale={1}
+          sdkUrl={UNICORN_SDK_URL}
           showPlaceholderOnError
           showPlaceholderWhileLoading
           width="100%"
