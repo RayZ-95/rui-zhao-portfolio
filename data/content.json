@@ -969,6 +969,36 @@
   ],
   "teachingExperiences": [
     {
+      "role": "Teaching Assistant",
+      "institution": "Louisiana State University",
+      "department": "Department of Textiles, Apparel Design and Merchandising",
+      "semester": "Fall",
+      "year": "2026",
+      "published": true,
+      "courseCode": "TAM 3430",
+      "courseTitle": "Emerging Technology / 7030 Creativity in Design",
+      "description": "Assisted the instructor with course activities and assignments related to emerging technologies in apparel design, and provided technical guidance to students in using CLO3D for 3D garment design, virtual prototyping, and assignment completion.",
+      "highlights": [
+        "Guest lecture: How to Make a Fashion Mood Board: From Inspiration to a Clear Design Direction"
+      ],
+      "sortOrder": 1
+    },
+    {
+      "role": "Teaching Assistant",
+      "institution": "Louisiana State University",
+      "department": "Department of Textiles, Apparel Design and Merchandising",
+      "semester": "Fall",
+      "year": "2026",
+      "published": true,
+      "courseCode": "TAM 3037",
+      "courseTitle": "Flat Pattern Design",
+      "description": "Assisted the instructor with classroom activities and assignments related to flat patternmaking and garment construction, evaluated and graded student assignments on patternmaking accuracy, garment fit, and technical execution, and provided feedback on pattern development, fitting adjustments, and garment design.",
+      "highlights": [
+        "Guest lecture: Drawing Fashion Flats with Adobe Illustrator"
+      ],
+      "sortOrder": 2
+    },
+    {
       "courseCode": "TAM 3042",
       "courseTitle": "Apparel Merchandise Buying and Management",
       "role": "Teaching Assistant",
@@ -978,7 +1008,7 @@
       "year": "2026",
       "description": "Supported course delivery, assisted students with assignments and merchandise planning projects, and contributed to grading and feedback.",
       "highlights": [],
-      "sortOrder": 1,
+      "sortOrder": 3,
       "published": true
     },
     {
@@ -991,7 +1021,7 @@
       "year": "2026",
       "description": "Supported classroom activities, student projects, grading, and feedback.",
       "highlights": [],
-      "sortOrder": 2,
+      "sortOrder": 4,
       "published": true
     },
     {
@@ -1004,7 +1034,7 @@
       "year": "2025",
       "description": "Taught retailing, consumer behavior, apparel buying, merchandise resources, negotiation, and AI-supported research and writing improvement.",
       "highlights": [],
-      "sortOrder": 3,
+      "sortOrder": 5,
       "published": true
     },
     {
@@ -1017,7 +1047,7 @@
       "year": "2025",
       "description": "Supported critiques and showcases and taught students how to use AI features in CLO3D to assist design development.",
       "highlights": [],
-      "sortOrder": 4,
+      "sortOrder": 6,
       "published": true
     },
     {
@@ -1029,8 +1059,10 @@
       "semester": "Spring",
       "year": "2025",
       "description": "Supported course guidance and taught students how to use AI features in Adobe Photoshop to assist design.",
-      "highlights": [],
-      "sortOrder": 5,
+      "highlights": [
+        "Guest lecture: AI-Assisted Pattern Design Using Adobe Photoshop"
+      ],
+      "sortOrder": 7,
       "published": true
     },
     {
@@ -1043,7 +1075,7 @@
       "year": "2025",
       "description": "Supported course delivery, assisted students with merchandising mathematics assignments, and contributed to grading and feedback.",
       "highlights": [],
-      "sortOrder": 6,
+      "sortOrder": 8,
       "published": true
     },
     {
@@ -1055,8 +1087,10 @@
       "semester": "Fall",
       "year": "2024",
       "description": "Supported course delivery for emerging technology and graduate creativity in design, including critiques, classroom activities, and student project guidance.",
-      "highlights": [],
-      "sortOrder": 7,
+      "highlights": [
+        "Guest lecture: Do You Want to Become the Next Fashion Design Influencer? Create Unique Prints With Midjourney!"
+      ],
+      "sortOrder": 9,
       "published": true
     },
     {
@@ -1069,7 +1103,7 @@
       "year": "2024",
       "description": "Supported course delivery, assisted students with merchandising mathematics assignments, and contributed to grading and feedback.",
       "highlights": [],
-      "sortOrder": 8,
+      "sortOrder": 10,
       "published": true
     },
     {
@@ -1082,7 +1116,7 @@
       "year": "2020",
       "description": "Taught fundamentals of draping techniques, pattern development through direct manipulation on the dress form, and foundational garment construction principles.",
       "highlights": [],
-      "sortOrder": 9,
+      "sortOrder": 11,
       "published": true
     }
   ],

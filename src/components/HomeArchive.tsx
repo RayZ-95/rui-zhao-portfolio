@@ -521,6 +521,8 @@ export function HomeArchive({ items }: { items: HomeArchiveItem[] }) {
     sceneStateRef.current = { group, meshes, floats, pulls, renderer, camera, layoutScale };
 
     let texturesCancelled = false;
+    let texturesReady = false;
+    let revealOpacity = 0;
     Promise.all(layers.map((layer) => createLayerTexture(layer))).then((results) => {
       if (texturesCancelled) {
         results.forEach((result) => result.texture.dispose());
@@ -535,6 +537,7 @@ export function HomeArchive({ items }: { items: HomeArchiveItem[] }) {
         pulls[index].planeW = result.planeW;
         pulls[index].planeH = result.planeH;
       });
+      texturesReady = true;
     });
 
     const pointer = pointerRef.current;
@@ -714,6 +717,8 @@ export function HomeArchive({ items }: { items: HomeArchiveItem[] }) {
         g.rotation.y += (0 - g.rotation.y) * 0.08;
         g.rotation.z += (0 - g.rotation.z) * 0.08;
 
+        if (texturesReady) revealOpacity += (1 - revealOpacity) * 0.05;
+
         ms.forEach((card, index) => {
           const layer = layers[index];
           const isSelected = selected === index;
@@ -759,7 +764,7 @@ export function HomeArchive({ items }: { items: HomeArchiveItem[] }) {
           card.position.z += (targetZ - card.position.z) * 0.08;
           card.scale.set(pl[index].scale, pl[index].scale, 1);
           card.renderOrder = isSelected ? 100 : hasSelection ? 0 : index;
-          card.visible = !hasSelection || isSelected;
+          card.visible = texturesReady && (!hasSelection || isSelected);
 
           const rotMix = pl[index].rotMix;
           const targetRotX = hasSelection ? layer.rotX * (1 - rotMix) : 0;
@@ -770,7 +775,7 @@ export function HomeArchive({ items }: { items: HomeArchiveItem[] }) {
           card.rotation.z += (targetRotZ - card.rotation.z) * 0.09;
 
           if (visual) {
-            setArchiveCardOpacity(card, pl[index].opacity);
+            setArchiveCardOpacity(card, pl[index].opacity * revealOpacity);
           }
         });
       }
