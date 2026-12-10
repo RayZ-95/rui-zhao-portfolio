@@ -1562,7 +1562,8 @@ html:has(.design-page) body {
   height: 100%;
   max-width: 100%;
   max-height: 100%;
-  object-fit: contain;
+  object-fit: cover;
+  object-position: center;
 }
 
 .master-strip__eyebrow {
