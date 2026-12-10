@@ -17,7 +17,10 @@ export function DesignProjectGallery({
   title: string;
 }) {
   const rootRef = useRef<HTMLDivElement>(null);
-  const slots = Array.from({ length: GALLERY_SLOTS }, (_, index) => images[index] ?? "");
+  const extended = images.length > GALLERY_SLOTS;
+  const slots = extended ? images : Array.from({ length: GALLERY_SLOTS }, (_, index) => images[index] ?? "");
+  const lead = extended ? slots.slice(0, GALLERY_SLOTS) : slots;
+  const rest = extended ? slots.slice(GALLERY_SLOTS) : [];
 
   useEffect(() => {
     const root = rootRef.current;
@@ -44,20 +47,21 @@ export function DesignProjectGallery({
     return () => ctx.revert();
   }, [images.length]);
 
-  return (
-    <div className="design-project-gallery" ref={rootRef}>
-      {slots.map((image, index) => (
+  const figures = (group: string[], start: number) =>
+    group.map((image, index) => {
+      const slot = start + index + 1;
+      return (
         <figure
           className={`design-project-gallery__item${image ? "" : " design-project-gallery__item--empty"}`}
           data-gallery-item
-          data-slot={index + 1}
-          key={`gallery-slot-${index}`}
+          data-slot={slot}
+          key={`gallery-slot-${slot}`}
         >
           {image ? (
             <>
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                alt={`${title} — image ${index + 1}`}
+                alt={`${title}, image ${slot}`}
                 className="design-project-gallery__image"
                 draggable={false}
                 src={encodePublicAssetPath(image)}
@@ -67,7 +71,13 @@ export function DesignProjectGallery({
             <span className="design-project-gallery__placeholder" aria-hidden="true" />
           )}
         </figure>
-      ))}
+      );
+    });
+
+  return (
+    <div className={`design-project-gallery${extended ? " design-project-gallery--extended" : ""}`} ref={rootRef}>
+      {extended ? <div className="design-project-gallery__lead">{figures(lead, 0)}</div> : figures(lead, 0)}
+      {rest.length > 0 ? <div className="design-project-gallery__rest">{figures(rest, GALLERY_SLOTS)}</div> : null}
     </div>
   );
 }

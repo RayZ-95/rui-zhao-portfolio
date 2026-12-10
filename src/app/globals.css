@@ -1100,6 +1100,32 @@ html:has(.design-page) body {
   object-fit: cover;
 }
 
+.design-project-gallery--extended {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+  min-height: 0;
+}
+
+.design-project-gallery__lead {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.72fr);
+  grid-template-rows: repeat(2, minmax(140px, 22vh));
+  gap: inherit;
+  min-height: clamp(320px, 48vh, 520px);
+}
+
+.design-project-gallery__rest {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: inherit;
+  margin-top: clamp(0.5rem, 0.9vw, 0.85rem);
+}
+
+.design-project-gallery__rest .design-project-gallery__item {
+  aspect-ratio: 4 / 5;
+}
+
 .design-card--image-only {
   width: clamp(240px, 34vw, 360px);
 }
@@ -1612,6 +1638,10 @@ html:has(.design-page) body {
   .design-project-gallery {
     min-height: clamp(360px, 62vw, 520px);
   }
+
+  .design-project-gallery--extended {
+    min-height: 0;
+  }
 }
 
 @media (max-width: 767px) {
@@ -1622,6 +1652,15 @@ html:has(.design-page) body {
   }
 
   .design-project-gallery__item[data-slot="1"] {
+    grid-row: auto;
+  }
+
+  .design-project-gallery__lead,
+  .design-project-gallery__rest {
+    grid-template-columns: 1fr;
+  }
+
+  .design-project-gallery__lead .design-project-gallery__item[data-slot="1"] {
     grid-row: auto;
   }
 

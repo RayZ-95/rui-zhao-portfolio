@@ -1,6 +1,34 @@
 {
   "designProjects": [
     {
+      "title": "Archlight, a Human-Centered Co-Design With the Wearer",
+      "slug": "archlight-human-centered-co-design",
+      "stage": "PhD",
+      "year": "2026",
+      "category": "Human-Centered Design",
+      "tags": [
+        "Co-design",
+        "Reflective visibility"
+      ],
+      "description": "Together with my advisor, Dr. Chuanlan Liu, I developed this human-centered co-design. The garment draws on the University of Georgia logo and mascot. Its curves follow the arcs of the logo, and its dots come from the mascot's spots.\n\nThe outfit is made of an outer jacket and a removable inner down jacket, so function sits alongside the visual reference. The outer jacket is fully waterproof, including the zippers. The down jacket can be worn for warmth in cold weather and removed when it is not needed. Reflective material is used along the white seams and in the spots derived from the mascot, so the wearer remains visible at night, for example while night running, and is easier to see safely.",
+      "coverImage": "/images/designs/ARCHLIGHT/front.jpg",
+      "galleryImages": [
+        "/images/designs/ARCHLIGHT/front.jpg",
+        "/images/designs/ARCHLIGHT/back.jpg",
+        "/images/designs/ARCHLIGHT/layers.jpg",
+        "/images/designs/ARCHLIGHT/side.jpg",
+        "/images/designs/ARCHLIGHT/open.jpg",
+        "/images/designs/ARCHLIGHT/collar.jpg",
+        "/images/designs/ARCHLIGHT/down-front.jpg",
+        "/images/designs/ARCHLIGHT/down-side.jpg",
+        "/images/designs/ARCHLIGHT/down-back.jpg"
+      ],
+      "sortOrder": 0,
+      "featured": true,
+      "published": true,
+      "section": "PhD"
+    },
+    {
       "title": "Sustainable Outdoor Gear Using Knit and Woven Fabrics: A Case of Shell Jacket",
       "slug": "sustainable-outdoor-gear-shell-jacket",
       "stage": "PhD",
