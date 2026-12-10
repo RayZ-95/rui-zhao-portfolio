@@ -24,6 +24,10 @@
         "/images/designs/ARCHLIGHT/down-side.jpg",
         "/images/designs/ARCHLIGHT/down-back.jpg"
       ],
+      "stackedImages": [
+        "/images/designs/ARCHLIGHT/open.jpg",
+        "/images/designs/ARCHLIGHT/collar.jpg"
+      ],
       "sortOrder": 0,
       "featured": true,
       "published": true,

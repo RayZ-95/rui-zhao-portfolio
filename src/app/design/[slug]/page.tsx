@@ -82,6 +82,7 @@ export default async function DesignProjectPage({ params }: PageProps) {
             largeSansTitle={project.largeSansTitle}
             portfolioImages={portfolioImages}
             section={sectionLabel}
+            stackedImages={project.stackedImages ?? []}
             title={stripTitle}
             year={project.year}
           />

@@ -21,6 +21,7 @@ export type DesignProject = {
   description: string;
   coverImage: string;
   galleryImages: string[];
+  stackedImages?: string[];
   galleryFolder?: string;
   heroImages?: string[];
   leftImages?: string[];

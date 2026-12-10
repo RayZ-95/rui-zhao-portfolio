@@ -29,6 +29,7 @@ export function MasterStripLayout({
   largeSansTitle = false,
   portfolioImages = [],
   section,
+  stackedImages = [],
   title,
   year
 }: {
@@ -38,12 +39,16 @@ export function MasterStripLayout({
   largeSansTitle?: boolean;
   portfolioImages?: string[];
   section: string;
+  stackedImages?: string[];
   title: string;
   year: string;
 }) {
   const scrollRef = useRef<HTMLDivElement>(null);
   const hasIntroCopy = Boolean(keywordList || description);
   const hasIntroPanel = Boolean(title.trim() || keywordList || description);
+  const stackSet = new Set(stackedImages);
+  const stack = stackedImages.filter((image) => portfolioImages.includes(image));
+  let stackPlaced = false;
 
   useEffect(() => {
     const row = scrollRef.current;
@@ -60,7 +65,11 @@ export function MasterStripLayout({
   }, []);
 
   return (
-    <div aria-label="Project presentation" className="master-strip" ref={scrollRef}>
+    <div
+      aria-label="Project presentation"
+      className={`master-strip${stack.length > 0 ? " master-strip--fitted" : ""}`}
+      ref={scrollRef}
+    >
       <div className="master-strip__track">
         {hasIntroPanel ? (
           <article
@@ -101,14 +110,34 @@ export function MasterStripLayout({
           </article>
         ) : null}
 
-        {portfolioImages.map((image, index) => (
-          <StripImage
-            alt={`${title} — 作品集 ${index + 1}`}
-            className="master-strip__panel master-strip__panel--portfolio"
-            key={`portfolio-${index + 1}-${image}`}
-            src={image}
-          />
-        ))}
+        {portfolioImages.map((image, index) => {
+          if (stackSet.has(image)) {
+            if (stackPlaced || stack.length < 2) return null;
+            stackPlaced = true;
+            return (
+              <div className="master-strip__panel master-strip__panel--stack" key="stacked-landscapes">
+                {stack.map((stackedImage, stackIndex) => (
+                  <StripImage
+                    alt={`${title}, detail ${stackIndex + 1}`}
+                    className="master-strip__stack-frame"
+                    imageClassName="master-strip__img"
+                    key={stackedImage}
+                    src={stackedImage}
+                  />
+                ))}
+              </div>
+            );
+          }
+
+          return (
+            <StripImage
+              alt={`${title}, image ${index + 1}`}
+              className="master-strip__panel master-strip__panel--portfolio"
+              key={`portfolio-${index + 1}-${image}`}
+              src={image}
+            />
+          );
+        })}
 
         {heroImages.map((image, index) => (
           <StripImage
