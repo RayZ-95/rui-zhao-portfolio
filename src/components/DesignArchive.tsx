@@ -102,17 +102,13 @@ function DesignProjectRow({ projects, twoRows = false }: { projects: DesignProje
     return null;
   }
 
-  const useTwoRows = twoRows && projects.length > 2;
+  const columns = twoRows && projects.length > 2 ? Math.ceil(projects.length / 2) : projects.length;
 
   return (
     <div className="design-row">
       <div
-        className={`design-row__track${useTwoRows ? " design-row__track--two-rows" : ""}`}
-        style={
-          useTwoRows
-            ? ({ "--design-row-columns": Math.ceil(projects.length / 2) } as React.CSSProperties)
-            : undefined
-        }
+        className="design-row__track"
+        style={{ "--design-row-columns": columns } as React.CSSProperties}
       >
         {projects.map((project) => (
           <div data-design-card key={project.slug}>
