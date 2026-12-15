@@ -36,6 +36,7 @@ export type DesignProject = {
   imageGroups?: DesignImageGroup[];
   stackedImages?: string[];
   matchImageHeights?: boolean;
+  videoPoster?: string;
   galleryFolder?: string;
   heroImages?: string[];
   leftImages?: string[];
