@@ -1649,6 +1649,17 @@ html:has(.design-page) body {
   max-width: 16rem;
 }
 
+.master-strip--compact.master-strip--matched .master-strip__panel--portfolio {
+  width: calc(var(--master-strip-height) * 0.75);
+}
+
+.master-strip--compact.master-strip--matched .master-strip__panel--portfolio .master-strip__img {
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+}
+
 .master-strip--compact .master-strip__panel--portfolio + .master-strip__panel--portfolio {
   margin-left: clamp(1.25rem, 3vw, 2.5rem);
 }
