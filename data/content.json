@@ -493,16 +493,19 @@
       "published": true
     },
     {
-      "title": "Exhibition Curation & Design",
+      "title": "Knitwear Exhibition",
       "slug": "exhibition-curation-and-design",
       "layout": "horizontal-strip",
       "largeSansTitle": true,
       "stage": "Undergraduate",
       "section": "Exhibition",
       "year": "",
-      "category": "",
-      "tags": [],
-      "description": "",
+      "category": "Exhibition Curation",
+      "tags": [
+        "Knitwear",
+        "Academic Exchange"
+      ],
+      "description": "During my undergraduate studies, I took part in curating and designing a knitwear exhibition, together with an academic exchange program organized around it. The exhibition followed the path from material to garment, bringing together yarn cones, knitted fabric samples, finished knit sweaters, and large hand-dyed indigo panels.\n\nThe indigo panels hung from the ceiling and defined the main space, while a lounge corner with chunky knit throws invited visitors to sit down, touch the textiles, and look closely at their structure. Alongside the exhibition, the academic exchange brought students and faculty together to discuss knitting techniques, textile craft, and design practice, turning the show into a shared space for learning as well as display.",
       "coverImage": "/images/designs/EXHIBITION/indigo-installation.jpg",
       "galleryImages": [
         "/images/designs/EXHIBITION/indigo-installation.jpg",
@@ -512,7 +515,7 @@
       ],
       "matchImageHeights": true,
       "heroImages": [],
-      "hideEditorialCopy": true,
+      "hideEditorialCopy": false,
       "sortOrder": 17,
       "featured": false,
       "published": true
