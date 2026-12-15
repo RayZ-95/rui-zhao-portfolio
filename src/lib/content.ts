@@ -138,7 +138,8 @@ export const designSkillsGroup = {
     { id: "Basics of Clothing Design", label: "Basics of Clothing Design" },
     { id: "Garment 3D", label: "Garment 3D" },
     { id: "Procreate", label: "Procreate" },
-    { id: "Knit Design", label: "Knit Design" }
+    { id: "Knit Design", label: "Knit Design" },
+    { id: "Pattern Design", label: "Pattern Design" }
   ]
 } as const satisfies {
   label: string;

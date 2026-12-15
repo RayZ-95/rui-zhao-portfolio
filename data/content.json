@@ -579,6 +579,37 @@
       "published": true
     },
     {
+      "title": "PATTERN DESIGN",
+      "slug": "pattern-design",
+      "layout": "horizontal-strip",
+      "largeSansTitle": true,
+      "stage": "Undergraduate",
+      "section": "Pattern Design",
+      "year": "",
+      "category": "",
+      "tags": [],
+      "description": "This project explores pattern design by combining traditional Chinese elements with natural and geometric motifs. Imperial dragon roundels, auspicious clouds, waves, and bats are reworked alongside flamingos, flowers, and classical sculpture, while a kaleidoscopic geometric print explores rhythm and symmetry through color.\n\nEach pattern is developed as a square print and then applied to bedding, pillows, and packaging, showing how the designs move from flat artwork to finished home textile products.",
+      "coverImage": "/images/designs/PATTERN DESIGN/p1-flamingo.jpg",
+      "galleryImages": [
+        "/images/designs/PATTERN DESIGN/p1-flamingo.jpg",
+        "/images/designs/PATTERN DESIGN/p1-flamingo-product.jpg",
+        "/images/designs/PATTERN DESIGN/p2-geometric.jpg",
+        "/images/designs/PATTERN DESIGN/p2-geometric-product.jpg",
+        "/images/designs/PATTERN DESIGN/p3-dragon.jpg",
+        "/images/designs/PATTERN DESIGN/p3-dragon-product.jpg",
+        "/images/designs/PATTERN DESIGN/p4-dragon-split.jpg",
+        "/images/designs/PATTERN DESIGN/p4-dragon-split-product.jpg",
+        "/images/designs/PATTERN DESIGN/p5-dragon-black.jpg",
+        "/images/designs/PATTERN DESIGN/p5-dragon-black-product.jpg"
+      ],
+      "matchImageHeights": true,
+      "heroImages": [],
+      "hideEditorialCopy": false,
+      "sortOrder": 19,
+      "featured": false,
+      "published": true
+    },
+    {
       "title": "Knitwear Exhibition",
       "slug": "exhibition-curation-and-design",
       "layout": "horizontal-strip",

@@ -10,7 +10,8 @@ export type DesignSection =
   | "Basics of Clothing Design"
   | "Garment 3D"
   | "Procreate"
-  | "Knit Design";
+  | "Knit Design"
+  | "Pattern Design";
 
 export type DesignImageGroup = {
   label: string;
