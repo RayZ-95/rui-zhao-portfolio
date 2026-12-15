@@ -588,6 +588,32 @@
       "sortOrder": 17,
       "featured": false,
       "published": true
+    },
+    {
+      "title": "Knit Design",
+      "slug": "knit-design",
+      "layout": "horizontal-strip",
+      "largeSansTitle": true,
+      "stage": "Undergraduate",
+      "section": "Exhibition",
+      "year": "",
+      "category": "Knit Design",
+      "tags": [
+        "Hand Knitting",
+        "Color",
+        "Pattern"
+      ],
+      "description": "This project explores hand knitting as a way of designing with color and pattern. Using a range of materials, including yarns of different weights, ribbons, and mixed fibers, I developed a series of hand-knitted samples that translate visual inspiration into textile surfaces.\n\nInspired by Claude Monet's Water Lilies and other images, the samples test how different materials, colors, and stitches create rhythm, texture, and pattern, turning painting-like color into knitted fabric.",
+      "coverImage": "/images/designs/KNIT DESIGN/monet-water-lilies.jpg",
+      "galleryImages": [
+        "/images/designs/KNIT DESIGN/monet-water-lilies.jpg"
+      ],
+      "matchImageHeights": true,
+      "heroImages": [],
+      "hideEditorialCopy": false,
+      "sortOrder": 18,
+      "featured": false,
+      "published": true
     }
   ],
   "homeArchiveImages": [
