@@ -509,14 +509,14 @@
       "coverImage": "/images/designs/EXHIBITION/poster.jpg",
       "galleryImages": [
         "/images/designs/EXHIBITION/poster.jpg",
+        "/images/designs/EXHIBITION/indigo-installation.jpg",
         "/images/designs/EXHIBITION/atrium.jpg",
         "/images/designs/EXHIBITION/yarn-cones.jpg",
         "/images/designs/EXHIBITION/indigo-panorama.jpg",
         "/images/designs/EXHIBITION/lounge-corner.jpg",
         "/images/designs/EXHIBITION/showroom.jpg",
         "/images/designs/EXHIBITION/knit-table.jpg",
-        "/images/designs/EXHIBITION/indigo-hanging.jpg",
-        "/images/designs/EXHIBITION/indigo-installation.jpg"
+        "/images/designs/EXHIBITION/indigo-hanging.jpg"
       ],
       "matchImageHeights": true,
       "heroImages": [],
