@@ -894,10 +894,6 @@ html:has(.design-page) body {
 
 @media (max-width: 767px) {
   .design-row__track {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .design-section-group .design-row__track {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
