@@ -670,6 +670,31 @@
       "published": true
     },
     {
+      "title": "GARMENT CONSTRUCTION",
+      "slug": "garment-construction",
+      "layout": "horizontal-strip",
+      "largeSansTitle": true,
+      "stage": "Undergraduate",
+      "section": "Garment Construction",
+      "year": "",
+      "category": "",
+      "tags": [],
+      "description": "This project documents my training in garment construction, learning how to sew a skirt, a shirt, and a pair of trousers from cut pieces to finished garments. Each piece focused on core sewing techniques, including waistbands, zippers, collars, cuffs, plackets, pockets, and seam finishing.\n\nThe skills came together in a final design piece: a sheer organza shirt decorated with embroidered cranes, golden lotus flowers, and sculptural leaves, combining precise construction with creative surface decoration.",
+      "coverImage": "/images/designs/GARMENT CONSTRUCTION/skirt.jpg",
+      "galleryImages": [
+        "/images/designs/GARMENT CONSTRUCTION/skirt.jpg",
+        "/images/designs/GARMENT CONSTRUCTION/shirt.jpg",
+        "/images/designs/GARMENT CONSTRUCTION/trousers.jpg",
+        "/images/designs/GARMENT CONSTRUCTION/final-design.jpg"
+      ],
+      "matchImageHeights": true,
+      "heroImages": [],
+      "hideEditorialCopy": false,
+      "sortOrder": 22,
+      "featured": false,
+      "published": true
+    },
+    {
       "title": "Knitwear Exhibition",
       "slug": "exhibition-curation-and-design",
       "layout": "horizontal-strip",

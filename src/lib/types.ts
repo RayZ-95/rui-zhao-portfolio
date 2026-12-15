@@ -13,7 +13,8 @@ export type DesignSection =
   | "Knit Design"
   | "Pattern Design"
   | "Fabric Manipulation"
-  | "Flat Pattern Making";
+  | "Flat Pattern Making"
+  | "Garment Construction";
 
 export type DesignImageGroup = {
   label: string;

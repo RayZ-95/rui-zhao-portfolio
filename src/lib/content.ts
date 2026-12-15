@@ -141,7 +141,8 @@ export const designSkillsGroup = {
     { id: "Knit Design", label: "Knit Design" },
     { id: "Pattern Design", label: "Pattern Design" },
     { id: "Fabric Manipulation", label: "Fabric Manipulation" },
-    { id: "Flat Pattern Making", label: "Flat Pattern Making" }
+    { id: "Flat Pattern Making", label: "Flat Pattern Making" },
+    { id: "Garment Construction", label: "Garment Construction" }
   ]
 } as const satisfies {
   label: string;

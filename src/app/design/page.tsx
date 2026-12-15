@@ -6,7 +6,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Design",
   description:
-    "Design archive by Rui Zhao across Ph.D., M.F.A., undergraduate, and design skills including fashion illustration, draping, basics of clothing design, garment 3D, Procreate, knit design, pattern design, fabric manipulation, and flat pattern making."
+    "Design archive by Rui Zhao across Ph.D., M.F.A., undergraduate, and design skills including fashion illustration, draping, basics of clothing design, garment 3D, Procreate, knit design, pattern design, fabric manipulation, flat pattern making, and garment construction."
 };
 
 export default function DesignPage() {
