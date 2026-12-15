@@ -7,13 +7,33 @@ function StripImage({
   alt,
   className,
   imageClassName = "master-strip__img",
+  poster,
   src
 }: {
   alt: string;
   className?: string;
   imageClassName?: string;
+  poster?: string;
   src: string;
 }) {
+  if (/\.(mp4|webm|mov)$/i.test(src)) {
+    return (
+      <figure className={className}>
+        <video
+          aria-label={alt}
+          className={imageClassName}
+          controls
+          height={720}
+          playsInline
+          poster={poster ? encodePublicAssetPath(poster) : undefined}
+          preload="metadata"
+          src={encodePublicAssetPath(src)}
+          width={1280}
+        />
+      </figure>
+    );
+  }
+
   return (
     <figure className={className}>
       {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -33,6 +53,7 @@ export function MasterStripLayout({
   stackedImages = [],
   matchImageHeights = false,
   title,
+  videoPoster,
   year
 }: {
   compactTitle?: boolean;
@@ -45,6 +66,7 @@ export function MasterStripLayout({
   stackedImages?: string[];
   matchImageHeights?: boolean;
   title: string;
+  videoPoster?: string;
   year: string;
 }) {
   const scrollRef = useRef<HTMLDivElement>(null);
@@ -142,6 +164,7 @@ export function MasterStripLayout({
               alt={`${title}, image ${index + 1}`}
               className="master-strip__panel master-strip__panel--portfolio"
               key={`portfolio-${index + 1}-${image}`}
+              poster={videoPoster}
               src={image}
             />
           );

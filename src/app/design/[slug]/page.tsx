@@ -100,6 +100,7 @@ export default async function DesignProjectPage({ params }: PageProps) {
             stackedImages={project.stackedImages ?? []}
             title={stripTitle}
             matchImageHeights={project.matchImageHeights}
+            videoPoster={project.coverImage}
             year={project.year}
           />
         ) : isMasterLayout ? (

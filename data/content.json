@@ -750,6 +750,28 @@
       "sortOrder": 18,
       "featured": false,
       "published": true
+    },
+    {
+      "title": "Virtual Fashion Show",
+      "slug": "virtual-fashion-show",
+      "layout": "horizontal-strip",
+      "largeSansTitle": true,
+      "stage": "MFA",
+      "section": "Exhibition",
+      "year": "",
+      "category": "",
+      "tags": [],
+      "description": "For my master's graduation collection, I designed the background and 3D scene for a virtual fashion show, presenting the collection as a 3D video. The scene, which I designed, places the looks in a surreal desert landscape with sand dunes, a blossoming tree, floating mirrored spheres, and a transparent pavilion.\n\nThe virtual show was realized in collaboration with classmates from the animation department, who helped bring the scene and the garments to life in motion.",
+      "coverImage": "/images/designs/VIRTUAL FASHION SHOW/scene.jpg",
+      "galleryImages": [
+        "/images/designs/VIRTUAL FASHION SHOW/virtual-fashion-show.mp4"
+      ],
+      "matchImageHeights": true,
+      "heroImages": [],
+      "hideEditorialCopy": false,
+      "sortOrder": 19,
+      "featured": false,
+      "published": true
     }
   ],
   "homeArchiveImages": [
