@@ -1588,6 +1588,16 @@ html:has(.design-page) body {
   background: transparent;
 }
 
+.master-strip--matched .master-strip__panel--stack {
+  width: calc((var(--master-strip-height) - var(--master-strip-gap)) / 2 * 16 / 9);
+}
+
+.master-strip--matched .master-strip__stack-frame .master-strip__img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
 .master-strip__stack-frame {
   flex: 1 1 0;
   display: flex;
