@@ -462,6 +462,14 @@
       "galleryImages": [
         "/images/designs/DRAPING/微信图片_20170608125517.jpg",
         "/images/designs/DRAPING/微信图片_20170608125522.jpg",
+        "/images/designs/DRAPING/shirt-side.jpg",
+        "/images/designs/DRAPING/shirt-front.jpg",
+        "/images/designs/DRAPING/shirt-back.jpg",
+        "/images/designs/DRAPING/bodice-front.jpg",
+        "/images/designs/DRAPING/bodice-side.jpg",
+        "/images/designs/DRAPING/bodice-back.jpg",
+        "/images/designs/DRAPING/dress-back-window.jpg",
+        "/images/designs/DRAPING/dress-front-window.jpg",
         "/images/designs/DRAPING/微信图片_20200303195408.jpg",
         "/images/designs/DRAPING/微信图片_20200303195417.jpg",
         "/images/designs/DRAPING/微信图片_20200303195437.jpg",
@@ -475,7 +483,8 @@
       "hideEditorialCopy": true,
       "sortOrder": 13,
       "featured": false,
-      "published": true
+      "published": true,
+      "matchImageHeights": true
     },
     {
       "title": "BASICS OF CLOTHING DESIGN",
