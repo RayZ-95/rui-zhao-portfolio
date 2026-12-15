@@ -22,7 +22,13 @@ export const designFolderManifest: Record<string, string[]> = {
     "/images/designs/FASHION ILLUSTRATION/i13.jpg",
     "/images/designs/FASHION ILLUSTRATION/i14.jpg",
     "/images/designs/FASHION ILLUSTRATION/i15.jpg",
-    "/images/designs/FASHION ILLUSTRATION/i16.jpg"
+    "/images/designs/FASHION ILLUSTRATION/i16.jpg",
+    "/images/designs/FASHION ILLUSTRATION/l02.png",
+    "/images/designs/FASHION ILLUSTRATION/l03.jpg",
+    "/images/designs/FASHION ILLUSTRATION/l04.jpg",
+    "/images/designs/FASHION ILLUSTRATION/l07.jpg",
+    "/images/designs/FASHION ILLUSTRATION/l08.jpg",
+    "/images/designs/FASHION ILLUSTRATION/l10.jpg"
   ],
   "/images/designs/DRAPING": [
     "/images/designs/DRAPING/微信图片_20170608125517.jpg",
