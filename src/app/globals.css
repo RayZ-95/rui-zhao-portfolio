@@ -1643,6 +1643,12 @@ html:has(.design-page) body {
   width: calc(var(--master-strip-height) * 0.92);
 }
 
+.master-strip--compact .master-strip__panel--intro,
+.master-strip--compact .master-strip__panel--intro-sans {
+  width: max-content;
+  max-width: 16rem;
+}
+
 .master-strip__panel--intro-sans .master-strip__eyebrow {
   font-family: var(--font-sans);
   font-size: calc(clamp(15px, 1.35vw, 17px) * var(--title-scale));

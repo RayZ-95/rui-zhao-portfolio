@@ -23,6 +23,7 @@ function StripImage({
 }
 
 export function MasterStripLayout({
+  compactTitle = false,
   description,
   heroImages,
   keywordList,
@@ -34,6 +35,7 @@ export function MasterStripLayout({
   title,
   year
 }: {
+  compactTitle?: boolean;
   description: string;
   heroImages: string[];
   keywordList: string;
@@ -71,7 +73,7 @@ export function MasterStripLayout({
       aria-label="Project presentation"
       className={`master-strip${stack.length > 0 ? " master-strip--fitted" : ""}${
         matchImageHeights ? " master-strip--matched" : ""
-      }`}
+      }${compactTitle ? " master-strip--compact" : ""}`}
       ref={scrollRef}
     >
       <div className="master-strip__track">

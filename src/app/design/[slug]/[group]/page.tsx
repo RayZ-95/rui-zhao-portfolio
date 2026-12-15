@@ -53,10 +53,12 @@ export default async function DesignImageGroupPage({ params }: PageProps) {
         </Link>
 
         <MasterStripLayout
+          compactTitle
           description=""
           heroImages={[]}
           keywordList=""
           largeSansTitle
+          matchImageHeights
           portfolioImages={images}
           section={designSectionLabel(resolveProjectSection(project))}
           title={group.label}
