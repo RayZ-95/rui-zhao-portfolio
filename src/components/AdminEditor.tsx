@@ -245,7 +245,7 @@ export function AdminEditor() {
                 <TextField label="Slug" value={project.slug} onChange={(value) => updateProject(index, { ...project, slug: value })} />
                 <TextField label="Stage" value={project.stage} onChange={(value) => updateProject(index, { ...project, stage: value as DesignProject["stage"] })} />
                 <TextField
-                  label="Section (PhD / Master / Undergraduate / Fashion Illustration / Draping / Basics of Clothing Design / Garment 3D / Procreate)"
+                  label="Section (PhD / Master / Undergraduate / Exhibition / Fashion Illustration / Draping / Basics of Clothing Design / Garment 3D / Procreate)"
                   value={project.section ?? ""}
                   onChange={(value) =>
                     updateProject(index, {

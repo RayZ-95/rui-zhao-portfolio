@@ -491,6 +491,30 @@
       "sortOrder": 16,
       "featured": false,
       "published": true
+    },
+    {
+      "title": "Exhibition Curation & Design",
+      "slug": "exhibition-curation-and-design",
+      "layout": "horizontal-strip",
+      "largeSansTitle": true,
+      "stage": "Undergraduate",
+      "section": "Exhibition",
+      "year": "",
+      "category": "",
+      "tags": [],
+      "description": "",
+      "coverImage": "/images/designs/EXHIBITION/indigo-installation.jpg",
+      "galleryImages": [
+        "/images/designs/EXHIBITION/indigo-installation.jpg",
+        "/images/designs/EXHIBITION/yarn-cones.jpg",
+        "/images/designs/EXHIBITION/knit-table.jpg",
+        "/images/designs/EXHIBITION/lounge-corner.jpg"
+      ],
+      "heroImages": [],
+      "hideEditorialCopy": true,
+      "sortOrder": 17,
+      "featured": false,
+      "published": true
     }
   ],
   "homeArchiveImages": [

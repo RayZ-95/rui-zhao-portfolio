@@ -78,9 +78,11 @@ export function MasterStripLayout({
             }${largeSansTitle ? " master-strip__panel--intro-sans" : ""}`}
           >
             <header className="master-strip__intro-head">
-              <p className="master-strip__eyebrow">
-                {year ? `${section} · ${year}` : section}
-              </p>
+              {year || section.toLowerCase() !== title.trim().toLowerCase() ? (
+                <p className="master-strip__eyebrow">
+                  {year ? `${section} · ${year}` : section}
+                </p>
+              ) : null}
               {title.trim() ? (
                 <h1
                   className={`master-strip__title${

@@ -4,6 +4,7 @@ export type DesignSection =
   | "PhD"
   | "Master"
   | "Undergraduate"
+  | "Exhibition"
   | "Fashion Illustration"
   | "Draping"
   | "Basics of Clothing Design"

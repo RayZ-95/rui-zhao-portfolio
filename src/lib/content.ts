@@ -110,13 +110,15 @@ export const cvSections = {
 export const mainDesignSections = [
   { id: "PhD", label: "Ph.D." },
   { id: "Master", label: "M.F.A." },
-  { id: "Undergraduate", label: "Undergraduate" }
+  { id: "Undergraduate", label: "Undergraduate" },
+  { id: "Exhibition", label: "Exhibition Curation & Design" }
 ] as const satisfies ReadonlyArray<{ id: DesignSection; label: string }>;
 
 export const designNavItems = [
   { id: "phd", label: "Ph.D." },
   { id: "master", label: "M.F.A." },
   { id: "undergraduate", label: "Undergraduate" },
+  { id: "exhibition", label: "Exhibition" },
   { id: "design-skills", label: "Design Skills" }
 ] as const;
 
@@ -124,6 +126,7 @@ export const designSectionAnchorIds = {
   PhD: "phd",
   Master: "master",
   Undergraduate: "undergraduate",
+  Exhibition: "exhibition",
   "Design Skills": "design-skills"
 } as const;
 
