@@ -973,6 +973,38 @@ html:has(.design-page) body {
   width: fit-content;
 }
 
+.design-group-index {
+  max-width: 42rem;
+  margin-top: clamp(2.5rem, 8vh, 5.5rem);
+}
+
+.design-group-index__heading {
+  margin: 0 0 clamp(1.75rem, 4vh, 3rem);
+  font-size: calc(clamp(13px, 1.3vw, 16px) * var(--title-scale));
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  line-height: 1.2;
+  text-transform: uppercase;
+  color: #666;
+}
+
+.design-group-index__link {
+  display: block;
+  padding: clamp(1rem, 2.2vh, 1.45rem) 0;
+  border-top: 1px solid rgba(17, 17, 17, 0.16);
+  color: #111;
+  font-size: calc(clamp(28px, 4vw, 48px) * var(--title-scale));
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.design-group-index__link:last-child {
+  border-bottom: 1px solid rgba(17, 17, 17, 0.16);
+}
+
 .design-project-page {
   width: 100%;
   max-width: none;
@@ -1517,25 +1549,6 @@ html:has(.design-page) body {
   padding: clamp(0.65rem, 1.35vw, 0.95rem);
   background: #ffffff;
   scrollbar-width: thin;
-}
-
-.master-strip__panel--group {
-  width: calc(var(--master-strip-height) * 0.46);
-  align-items: flex-start;
-  justify-content: center;
-  padding: clamp(0.65rem, 1.35vw, 0.95rem);
-  background: #ffffff;
-}
-
-.master-strip__group-label {
-  margin: 0;
-  font-family: var(--font-sans);
-  font-size: calc(clamp(20px, 2vw, 28px) * var(--title-scale));
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  line-height: 1.2;
-  text-transform: uppercase;
-  color: #111;
 }
 
 .master-strip__panel--portfolio,

@@ -395,6 +395,7 @@
       "imageGroups": [
         {
           "label": "Portrait",
+          "slug": "portrait",
           "images": [
             "/images/designs/FASHION ILLUSTRATION/w1.jpg",
             "/images/designs/FASHION ILLUSTRATION/w2.jpg",
@@ -408,6 +409,7 @@
         },
         {
           "label": "Full Figure",
+          "slug": "full-figure",
           "images": [
             "/images/designs/FASHION ILLUSTRATION/w7.jpg",
             "/images/designs/FASHION ILLUSTRATION/i01.jpg",
@@ -424,6 +426,11 @@
             "/images/designs/FASHION ILLUSTRATION/4.png",
             "/images/designs/FASHION ILLUSTRATION/f1.jpg"
           ]
+        },
+        {
+          "label": "Line Drawing",
+          "slug": "line-drawing",
+          "images": []
         }
       ]
     },

@@ -74,12 +74,26 @@ export default async function DesignProjectPage({ params }: PageProps) {
           ← Design
         </Link>
 
-        {project.layout === "horizontal-strip" ? (
+        {project.imageGroups && project.imageGroups.length > 0 ? (
+          <div className="design-group-index">
+            <h1 className="design-group-index__heading">{project.title}</h1>
+            <nav aria-label={project.title}>
+              {project.imageGroups.map((group) => (
+                <Link
+                  className="design-group-index__link"
+                  href={`/design/${project.slug}/${group.slug}`}
+                  key={group.slug}
+                >
+                  {group.label}
+                </Link>
+              ))}
+            </nav>
+          </div>
+        ) : project.layout === "horizontal-strip" ? (
           <MasterStripLayout
             description={description}
             heroImages={heroImages}
             keywordList={showEditorialCopy ? keywordList : ""}
-            imageGroups={project.imageGroups ?? []}
             largeSansTitle={project.largeSansTitle}
             portfolioImages={portfolioImages}
             section={sectionLabel}

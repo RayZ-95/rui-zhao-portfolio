@@ -13,6 +13,7 @@ export type DesignSection =
 
 export type DesignImageGroup = {
   label: string;
+  slug: string;
   images: string[];
 };
 
