@@ -30,6 +30,7 @@ export function MasterStripLayout({
   portfolioImages = [],
   section,
   stackedImages = [],
+  matchImageHeights = false,
   title,
   year
 }: {
@@ -40,6 +41,7 @@ export function MasterStripLayout({
   portfolioImages?: string[];
   section: string;
   stackedImages?: string[];
+  matchImageHeights?: boolean;
   title: string;
   year: string;
 }) {
@@ -67,7 +69,9 @@ export function MasterStripLayout({
   return (
     <div
       aria-label="Project presentation"
-      className={`master-strip${stack.length > 0 ? " master-strip--fitted" : ""}`}
+      className={`master-strip${stack.length > 0 ? " master-strip--fitted" : ""}${
+        matchImageHeights ? " master-strip--matched" : ""
+      }`}
       ref={scrollRef}
     >
       <div className="master-strip__track">

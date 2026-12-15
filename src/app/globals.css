@@ -1535,6 +1535,18 @@ html:has(.design-page) body {
   padding: 0;
 }
 
+.master-strip--matched .master-strip__panel--portfolio {
+  width: auto;
+  padding: 0;
+}
+
+.master-strip--matched .master-strip__panel--portfolio .master-strip__img {
+  width: auto;
+  height: 100%;
+  max-width: none;
+  object-fit: contain;
+}
+
 .master-strip__panel--stack {
   gap: var(--master-strip-gap);
   min-width: 0;

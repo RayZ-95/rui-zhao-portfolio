@@ -23,6 +23,7 @@ export type DesignProject = {
   coverImage: string;
   galleryImages: string[];
   stackedImages?: string[];
+  matchImageHeights?: boolean;
   galleryFolder?: string;
   heroImages?: string[];
   leftImages?: string[];

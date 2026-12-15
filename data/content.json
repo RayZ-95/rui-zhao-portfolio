@@ -510,6 +510,7 @@
         "/images/designs/EXHIBITION/knit-table.jpg",
         "/images/designs/EXHIBITION/lounge-corner.jpg"
       ],
+      "matchImageHeights": true,
       "heroImages": [],
       "hideEditorialCopy": true,
       "sortOrder": 17,
