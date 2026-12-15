@@ -619,6 +619,32 @@
       "published": true
     },
     {
+      "title": "FABRIC MANIPULATION",
+      "slug": "fabric-manipulation",
+      "layout": "horizontal-strip",
+      "largeSansTitle": true,
+      "stage": "Undergraduate",
+      "section": "Fabric Manipulation",
+      "year": "",
+      "category": "",
+      "tags": [],
+      "description": "This project explores fabric manipulation, using different fabrics and materials to reconstruct and redesign textile surfaces. Torn fabric strips, felted wool, loose threads, feathers, sequins, pearls, fur, and woven remnants are layered, stitched, and embroidered to build new textures and compositions.\n\nThrough patchwork, hand embroidery, and mixed-media layering, each piece tests how materials of different weights, colors, and finishes can be combined, turning ordinary fabrics into expressive, tactile surfaces.",
+      "coverImage": "/images/designs/FABRIC MANIPULATION/fabric-strips.png",
+      "galleryImages": [
+        "/images/designs/FABRIC MANIPULATION/fabric-strips.png",
+        "/images/designs/FABRIC MANIPULATION/feather-threads.jpg",
+        "/images/designs/FABRIC MANIPULATION/wool-embroidery.jpg",
+        "/images/designs/FABRIC MANIPULATION/patchwork.jpg",
+        "/images/designs/FABRIC MANIPULATION/butterfly-embroidery.jpg"
+      ],
+      "matchImageHeights": true,
+      "heroImages": [],
+      "hideEditorialCopy": false,
+      "sortOrder": 20,
+      "featured": false,
+      "published": true
+    },
+    {
       "title": "Knitwear Exhibition",
       "slug": "exhibition-curation-and-design",
       "layout": "horizontal-strip",

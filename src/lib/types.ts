@@ -11,7 +11,8 @@ export type DesignSection =
   | "Garment 3D"
   | "Procreate"
   | "Knit Design"
-  | "Pattern Design";
+  | "Pattern Design"
+  | "Fabric Manipulation";
 
 export type DesignImageGroup = {
   label: string;
