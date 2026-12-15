@@ -883,6 +883,16 @@ html:has(.design-page) body {
   padding-right: clamp(1.5rem, 4vw, 3rem);
 }
 
+.design-row__track--two-rows {
+  display: grid;
+  grid-template-columns: repeat(var(--design-row-columns), auto);
+  row-gap: clamp(2rem, 4vw, 3rem);
+}
+
+.design-section-group .design-row__track--two-rows .design-card {
+  width: clamp(170px, 15vw, 260px);
+}
+
 .design-card {
   width: clamp(240px, 34vw, 360px);
   flex-shrink: 0;

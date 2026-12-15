@@ -97,14 +97,23 @@ function DesignCard({ project }: { project: DesignProject }) {
   );
 }
 
-function DesignProjectRow({ projects }: { projects: DesignProject[] }) {
+function DesignProjectRow({ projects, twoRows = false }: { projects: DesignProject[]; twoRows?: boolean }) {
   if (projects.length === 0) {
     return null;
   }
 
+  const useTwoRows = twoRows && projects.length > 2;
+
   return (
     <div className="design-row">
-      <div className="design-row__track">
+      <div
+        className={`design-row__track${useTwoRows ? " design-row__track--two-rows" : ""}`}
+        style={
+          useTwoRows
+            ? ({ "--design-row-columns": Math.ceil(projects.length / 2) } as React.CSSProperties)
+            : undefined
+        }
+      >
         {projects.map((project) => (
           <div data-design-card key={project.slug}>
             <DesignCard project={project} />
@@ -202,7 +211,7 @@ export function DesignArchive({ projects }: { projects: DesignProject[] }) {
               {section.label}
             </h2>
 
-            <DesignProjectRow projects={section.projects} />
+            <DesignProjectRow projects={section.projects} twoRows={section.id === "PhD"} />
           </section>
         ))}
 
@@ -216,7 +225,7 @@ export function DesignArchive({ projects }: { projects: DesignProject[] }) {
               {designSkillsGroup.label}
             </h2>
 
-            <DesignProjectRow projects={skillProjects} />
+            <DesignProjectRow projects={skillProjects} twoRows />
           </section>
         ) : null}
       </div>
