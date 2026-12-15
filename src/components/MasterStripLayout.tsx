@@ -1,7 +1,8 @@
 "use client";
 
 import { encodePublicAssetPath } from "@/lib/content";
-import { useEffect, useRef } from "react";
+import type { DesignImageGroup } from "@/lib/types";
+import { Fragment, useEffect, useRef } from "react";
 
 function StripImage({
   alt,
@@ -25,6 +26,7 @@ function StripImage({
 export function MasterStripLayout({
   description,
   heroImages,
+  imageGroups = [],
   keywordList,
   largeSansTitle = false,
   portfolioImages = [],
@@ -36,6 +38,7 @@ export function MasterStripLayout({
 }: {
   description: string;
   heroImages: string[];
+  imageGroups?: DesignImageGroup[];
   keywordList: string;
   largeSansTitle?: boolean;
   portfolioImages?: string[];
@@ -116,7 +119,26 @@ export function MasterStripLayout({
           </article>
         ) : null}
 
-        {portfolioImages.map((image, index) => {
+        {imageGroups.length > 0
+          ? imageGroups.map((group) => (
+              <Fragment key={group.label}>
+                <article className="master-strip__panel master-strip__panel--group">
+                  <h2 className="master-strip__group-label">{group.label}</h2>
+                </article>
+                {group.images.map((image, index) => (
+                  <StripImage
+                    alt={`${group.label}, image ${index + 1}`}
+                    className="master-strip__panel master-strip__panel--portfolio"
+                    key={`${group.label}-${index + 1}-${image}`}
+                    src={image}
+                  />
+                ))}
+              </Fragment>
+            ))
+          : null}
+
+        {imageGroups.length === 0
+          ? portfolioImages.map((image, index) => {
           if (stackSet.has(image)) {
             if (stackPlaced || stack.length < 2) return null;
             stackPlaced = true;
@@ -143,7 +165,8 @@ export function MasterStripLayout({
               src={image}
             />
           );
-        })}
+        })
+          : null}
 
         {heroImages.map((image, index) => (
           <StripImage

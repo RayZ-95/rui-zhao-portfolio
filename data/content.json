@@ -391,7 +391,41 @@
       "hideEditorialCopy": true,
       "sortOrder": 12,
       "featured": false,
-      "published": true
+      "published": true,
+      "imageGroups": [
+        {
+          "label": "Portrait",
+          "images": [
+            "/images/designs/FASHION ILLUSTRATION/w1.jpg",
+            "/images/designs/FASHION ILLUSTRATION/w2.jpg",
+            "/images/designs/FASHION ILLUSTRATION/w3.jpg",
+            "/images/designs/FASHION ILLUSTRATION/w4.jpg",
+            "/images/designs/FASHION ILLUSTRATION/w5.jpg",
+            "/images/designs/FASHION ILLUSTRATION/w6.jpg",
+            "/images/designs/FASHION ILLUSTRATION/i14.jpg",
+            "/images/designs/FASHION ILLUSTRATION/i15.jpg"
+          ]
+        },
+        {
+          "label": "Full Figure",
+          "images": [
+            "/images/designs/FASHION ILLUSTRATION/w7.jpg",
+            "/images/designs/FASHION ILLUSTRATION/i01.jpg",
+            "/images/designs/FASHION ILLUSTRATION/i05.jpg",
+            "/images/designs/FASHION ILLUSTRATION/i06.jpg",
+            "/images/designs/FASHION ILLUSTRATION/i09.jpg",
+            "/images/designs/FASHION ILLUSTRATION/i11.jpg",
+            "/images/designs/FASHION ILLUSTRATION/i12.jpg",
+            "/images/designs/FASHION ILLUSTRATION/i13.jpg",
+            "/images/designs/FASHION ILLUSTRATION/i16.jpg",
+            "/images/designs/FASHION ILLUSTRATION/1.png",
+            "/images/designs/FASHION ILLUSTRATION/2.png",
+            "/images/designs/FASHION ILLUSTRATION/3.png",
+            "/images/designs/FASHION ILLUSTRATION/4.png",
+            "/images/designs/FASHION ILLUSTRATION/f1.jpg"
+          ]
+        }
+      ]
     },
     {
       "title": "DRAPING",

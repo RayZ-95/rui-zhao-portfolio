@@ -79,6 +79,7 @@ export default async function DesignProjectPage({ params }: PageProps) {
             description={description}
             heroImages={heroImages}
             keywordList={showEditorialCopy ? keywordList : ""}
+            imageGroups={project.imageGroups ?? []}
             largeSansTitle={project.largeSansTitle}
             portfolioImages={portfolioImages}
             section={sectionLabel}

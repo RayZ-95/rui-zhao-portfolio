@@ -11,6 +11,11 @@ export type DesignSection =
   | "Garment 3D"
   | "Procreate";
 
+export type DesignImageGroup = {
+  label: string;
+  images: string[];
+};
+
 export type DesignProject = {
   title: string;
   slug: string;
@@ -22,6 +27,7 @@ export type DesignProject = {
   description: string;
   coverImage: string;
   galleryImages: string[];
+  imageGroups?: DesignImageGroup[];
   stackedImages?: string[];
   matchImageHeights?: boolean;
   galleryFolder?: string;

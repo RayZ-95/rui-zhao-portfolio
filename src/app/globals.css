@@ -1519,6 +1519,25 @@ html:has(.design-page) body {
   scrollbar-width: thin;
 }
 
+.master-strip__panel--group {
+  width: calc(var(--master-strip-height) * 0.46);
+  align-items: flex-start;
+  justify-content: center;
+  padding: clamp(0.65rem, 1.35vw, 0.95rem);
+  background: #ffffff;
+}
+
+.master-strip__group-label {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: calc(clamp(20px, 2vw, 28px) * var(--title-scale));
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.2;
+  text-transform: uppercase;
+  color: #111;
+}
+
 .master-strip__panel--portfolio,
 .master-strip__panel--hero {
   width: var(--master-strip-height);
