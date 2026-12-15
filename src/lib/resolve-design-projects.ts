@@ -42,7 +42,10 @@ const designSkillSectionIds = new Set<string>(designSkillsGroup.sections.map((se
 
 export function homeDesignArchiveItems(limit = 20): HomeArchiveItem[] {
   return resolveDesignProjects()
-    .filter((project) => !designSkillSectionIds.has(resolveProjectSection(project)))
+    .filter((project) => {
+      const section = resolveProjectSection(project);
+      return !designSkillSectionIds.has(section) && section !== "Exhibition";
+    })
     .map((project) => ({
       title: project.title,
       label: `Design · ${project.year}`,
