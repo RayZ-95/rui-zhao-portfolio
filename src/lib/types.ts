@@ -12,7 +12,8 @@ export type DesignSection =
   | "Procreate"
   | "Knit Design"
   | "Pattern Design"
-  | "Fabric Manipulation";
+  | "Fabric Manipulation"
+  | "Flat Pattern Making";
 
 export type DesignImageGroup = {
   label: string;

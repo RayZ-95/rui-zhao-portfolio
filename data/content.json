@@ -645,6 +645,31 @@
       "published": true
     },
     {
+      "title": "FLAT PATTERN MAKING",
+      "slug": "flat-pattern-making",
+      "layout": "horizontal-strip",
+      "largeSansTitle": true,
+      "stage": "Undergraduate",
+      "section": "Flat Pattern Making",
+      "year": "",
+      "category": "",
+      "tags": [],
+      "description": "This project presents hand-drafted flat patterns developed from body measurements and proportional formulas. The drafts cover basic straight trousers, a fitted princess-line dress, a tailored jacket with a two-piece sleeve, and a bodice block with a fitted sleeve.\n\nEach pattern works through key construction details, including waist and bust darts, princess seams, crotch curves, armholes, and sleeve caps, building a precise understanding of how flat pattern pieces translate into fit and shape on the body.",
+      "coverImage": "/images/designs/FLAT PATTERN MAKING/trousers.jpg",
+      "galleryImages": [
+        "/images/designs/FLAT PATTERN MAKING/trousers.jpg",
+        "/images/designs/FLAT PATTERN MAKING/princess-dress.jpg",
+        "/images/designs/FLAT PATTERN MAKING/jacket.jpg",
+        "/images/designs/FLAT PATTERN MAKING/bodice-sleeve.png"
+      ],
+      "matchImageHeights": true,
+      "heroImages": [],
+      "hideEditorialCopy": false,
+      "sortOrder": 21,
+      "featured": false,
+      "published": true
+    },
+    {
       "title": "Knitwear Exhibition",
       "slug": "exhibition-curation-and-design",
       "layout": "horizontal-strip",
