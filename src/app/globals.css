@@ -1649,6 +1649,10 @@ html:has(.design-page) body {
   max-width: 16rem;
 }
 
+.master-strip--compact .master-strip__panel--portfolio + .master-strip__panel--portfolio {
+  margin-left: clamp(1.25rem, 3vw, 2.5rem);
+}
+
 .master-strip__panel--intro-sans .master-strip__eyebrow {
   font-family: var(--font-sans);
   font-size: calc(clamp(15px, 1.35vw, 17px) * var(--title-scale));
