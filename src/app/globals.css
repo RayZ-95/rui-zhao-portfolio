@@ -1654,11 +1654,11 @@ html:has(.design-page) body {
   color: #111;
 }
 
-.master-strip--fitted .master-strip__intro-head {
+.master-strip--has-stack .master-strip__intro-head {
   flex: 0 0 auto;
 }
 
-.master-strip--fitted .master-strip__title {
+.master-strip--has-stack .master-strip__title:not(.master-strip__title--sans) {
   font-size: calc(clamp(28px, 2.8vw, 36px) * var(--title-scale));
   line-height: 1.15;
   letter-spacing: -0.02em;

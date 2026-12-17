@@ -93,7 +93,9 @@ export function MasterStripLayout({
   return (
     <div
       aria-label="Project presentation"
-      className={`master-strip${stack.length > 0 && !matchImageHeights ? " master-strip--fitted" : ""}${
+      className={`master-strip${stack.length > 0 ? " master-strip--has-stack" : ""}${
+        stack.length > 0 && !matchImageHeights ? " master-strip--fitted" : ""
+      }${
         matchImageHeights ? " master-strip--matched" : ""
       }${compactTitle ? " master-strip--compact" : ""}`}
       ref={scrollRef}
