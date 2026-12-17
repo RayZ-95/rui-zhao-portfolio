@@ -1,6 +1,40 @@
 {
   "designProjects": [
     {
+      "title": "Built for the Transition: Seamless Knitwear for HYROX",
+      "slug": "built-for-the-transition-hyrox",
+      "layout": "horizontal-strip",
+      "stage": "PhD",
+      "year": "2026",
+      "category": "HYROX",
+      "tags": [
+        "Seamless knitting",
+        "Body mapping",
+        "Kinesiology tape"
+      ],
+      "description": "HYROX is a global fitness race that alternates eight 1-km runs with workout stations such as sled pushes, sandbag lunges, and wall balls. Research has begun to examine its physiological demands, but apparel design for the race has received little attention. Constant transitions between running and strength work call for garments combining targeted support, ventilation, and freedom of movement.\n\nTo address the need for targeted support, breathability, and freedom of movement in HYROX, the design draws on kinesiology tape placement and direction and uses body mapping to determine where to place support bands and vary knit structures. The cropped zip-front top and high-waisted shorts are seamlessly knitted with Coolmax yarn. Seamless knitting integrates the support bands, denser support zones, and more flexible areas into the garment body, reducing the need for seams between zones. Coolmax yarn helps move perspiration toward the fabric surface.\n\nDenser ribbing at the underbust and waistband provides a close, secure fit. Breathable knit structures across the chest and back promote airflow, and a small opening below the X-shaped back panel provides additional ventilation. Mint green and lavender outline the functional zones and give the ensemble a fresh, sporty look. A coordinating cropped jacket can be layered over the set for additional coverage during outdoor training and warm-ups. The ensemble demonstrates how seamless knitting can translate body-mapping principles into apparel for hybrid fitness racing.",
+      "coverImage": "/images/designs/BUILT FOR THE TRANSITION/jacket-front.jpg",
+      "galleryImages": [
+        "/images/designs/BUILT FOR THE TRANSITION/jacket-front.jpg",
+        "/images/designs/BUILT FOR THE TRANSITION/jacket-back.jpg",
+        "/images/designs/BUILT FOR THE TRANSITION/jacket-side.jpg",
+        "/images/designs/BUILT FOR THE TRANSITION/front.jpg",
+        "/images/designs/BUILT FOR THE TRANSITION/back.jpg",
+        "/images/designs/BUILT FOR THE TRANSITION/side.jpg",
+        "/images/designs/BUILT FOR THE TRANSITION/top-detail.jpg",
+        "/images/designs/BUILT FOR THE TRANSITION/shorts-detail.jpg"
+      ],
+      "stackedImages": [
+        "/images/designs/BUILT FOR THE TRANSITION/top-detail.jpg",
+        "/images/designs/BUILT FOR THE TRANSITION/shorts-detail.jpg"
+      ],
+      "sortOrder": 0,
+      "featured": true,
+      "published": true,
+      "section": "PhD",
+      "matchImageHeights": true
+    },
+    {
       "title": "Archlight, a Human-Centered Co-Design With the Wearer",
       "slug": "archlight-human-centered-co-design",
       "layout": "horizontal-strip",
@@ -28,7 +62,7 @@
         "/images/designs/ARCHLIGHT/open.jpg",
         "/images/designs/ARCHLIGHT/collar.jpg"
       ],
-      "sortOrder": 0,
+      "sortOrder": 1,
       "featured": true,
       "published": true,
       "section": "PhD"
@@ -51,7 +85,7 @@
         "/images/designs/shell jacket 2.jpg",
         "/images/designs/shell jacket 3.jpg"
       ],
-      "sortOrder": 5,
+      "sortOrder": 6,
       "featured": true,
       "published": true,
       "section": "PhD"
@@ -74,7 +108,7 @@
         "/images/designs/BLOOMING 2.jpg",
         "/images/designs/BLOOMING 3.jpg"
       ],
-      "sortOrder": 2,
+      "sortOrder": 3,
       "featured": true,
       "published": true,
       "section": "PhD"
@@ -96,7 +130,7 @@
         "/images/designs/SONG DYNASTY PEONY/Reconstructing Song Dynasty Peony_GRS_Front1.jpg",
         "/images/designs/SONG DYNASTY PEONY/Reconstructing Song Dynasty Peony_GRS_Back1jpg.jpg"
       ],
-      "sortOrder": 1,
+      "sortOrder": 2,
       "featured": true,
       "published": true,
       "section": "PhD"
@@ -119,7 +153,7 @@
         "/images/designs/chiton 2.jpg",
         "/images/designs/chiton 3.jpg"
       ],
-      "sortOrder": 4,
+      "sortOrder": 5,
       "featured": true,
       "published": true,
       "section": "PhD"
@@ -141,7 +175,7 @@
         "/images/designs/kent 3.jpg",
         "/images/designs/kent 2.jpg"
       ],
-      "sortOrder": 3,
+      "sortOrder": 4,
       "featured": true,
       "published": true,
       "section": "PhD"
