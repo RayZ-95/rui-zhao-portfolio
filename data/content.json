@@ -1226,6 +1226,20 @@
     {
       "authors": "Zhao, R., & Liu, C.",
       "year": "2026",
+      "title": "Built for the transition: Seamless knitwear for HYROX.",
+      "type": "Design Exhibitions",
+      "venue": "Juried Invited Design Exhibition, 2027 Fashion and Functionality Symposium, Iowa State University, Ames, IA.",
+      "status": "Under review for exhibition",
+      "doiUrl": "",
+      "externalUrl": "",
+      "citationText": "Zhao, R., & Liu, C. (2026, Under review for exhibition). Built for the transition: Seamless knitwear for HYROX. Juried Invited Design Exhibition, 2027 Fashion and Functionality Symposium, Iowa State University, Ames, IA.",
+      "sortOrder": 25,
+      "published": true,
+      "coverImage": "/images/designs/BUILT FOR THE TRANSITION/jacket-front.jpg"
+    },
+    {
+      "authors": "Zhao, R., & Liu, C.",
+      "year": "2026",
       "title": "Reconstructing Song Dynasty peony motifs in the age of AI: A knit jacquard design transformation.",
       "type": "Design Exhibitions",
       "venue": "Submitted to the International Textile and Apparel Association Annual Conference Proceedings. Accepted for exhibition.",
@@ -1233,7 +1247,7 @@
       "doiUrl": "",
       "externalUrl": "",
       "citationText": "Zhao, R., & Liu, C. (2026, Accepted for exhibition). Reconstructing Song Dynasty peony motifs in the age of AI: A knit jacquard design transformation. Submitted to the International Textile and Apparel Association Annual Conference Proceedings.",
-      "sortOrder": 25,
+      "sortOrder": 26,
       "published": true,
       "coverImage": "/images/designs/IMG_7327.JPG"
     },
@@ -1247,7 +1261,7 @@
       "doiUrl": "https://doi.org/10.31390/lsufashion.26.2",
       "externalUrl": "https://repository.lsu.edu/cgi/viewcontent.cgi?article=1044&context=lsufashion2026",
       "citationText": "Zhao, R., & Liu, C. (2026). Blooming Bayou: A Louisiana wetland-inspired fashion design based on native floral imagery. LSU Fashion and AI x Policy Symposium. https://doi.org/10.31390/lsufashion.26.2",
-      "sortOrder": 26,
+      "sortOrder": 27,
       "published": true,
       "coverImage": "/images/designs/环保比赛.jpg"
     },
@@ -1261,7 +1275,7 @@
       "doiUrl": "",
       "externalUrl": "https://oaks.kent.edu/node/19730",
       "citationText": "Zhao, R., Yan, Y., Xia, S., & Liu, C. (2026). Venus Fold: A Knitted Translation of Sculptural Drapery. 2026 KnitFUTURES Symposium. https://oaks.kent.edu/node/19730",
-      "sortOrder": 27,
+      "sortOrder": 28,
       "published": true,
       "coverImage": "/images/designs/kent 1.jpg"
     },
@@ -1275,7 +1289,7 @@
       "doiUrl": "https://doi.org/10.31274/itaa.21431",
       "externalUrl": "",
       "citationText": "Zhao, R., Zhang, Y., Xia, S., & Liu, C. (2025). Reimagining the chiton: Advancing zero-waste knitwear through historical inspiration and digital innovation. International Textile and Apparel Association Annual Conference Proceedings, 82(1). https://doi.org/10.31274/itaa.21431",
-      "sortOrder": 28,
+      "sortOrder": 29,
       "published": true,
       "coverImage": "/images/designs/reimagining-the-chiton.jpg"
     },
@@ -1289,7 +1303,7 @@
       "doiUrl": "",
       "externalUrl": "",
       "citationText": "Xia, S., Zhao, R., Liu, C., & Zhang, Y. (2025). The hemp shell: Zero-waste tube-to-wear garment through flatbed knitting. Exhibited at the International Textile and Apparel Association Annual Conference.",
-      "sortOrder": 29,
+      "sortOrder": 30,
       "published": true,
       "coverImage": "/images/designs/Knit and Woven Combined Shell Jacket.jpg"
     },
@@ -1303,7 +1317,7 @@
       "doiUrl": "https://doi.org/10.31274/itaa.18779",
       "externalUrl": "",
       "citationText": "Zhao, R., Xia, S., & Liu, C. (2024). Sustainable outdoor gear using knit and woven fabrics: A case of shell jacket. International Textile and Apparel Association Annual Conference Proceedings, 81(1). https://doi.org/10.31274/itaa.18779",
-      "sortOrder": 30,
+      "sortOrder": 31,
       "published": true,
       "coverImage": "/images/designs/Knit and Woven Combined Shell Jacket.jpg"
     },
@@ -1317,7 +1331,7 @@
       "doiUrl": "",
       "externalUrl": "",
       "citationText": "Liu, D. W. (Ed.). (2023). Textile Cultural Heritage Literature Integration: Yuan Collection. Donghua University Press. ISBN 978-7-5669-2347-9. Contributor: Zhao, R. (manuscript writing and proofreading).",
-      "sortOrder": 31,
+      "sortOrder": 32,
       "published": true
     }
   ],
